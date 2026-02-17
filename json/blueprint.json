@@ -1,0 +1,24 @@
+{
+  "forms": [],
+  "inputs": [],
+  "dropdowns": [],
+  "buttons": [],
+  "tables": [],
+  "links": [
+    {
+      "description": "Element: a, Text: Learn more",
+      "type": "a",
+      "primary_selector": "a",
+      "fallback_selector": "",
+      "risk_level": "High",
+      "interaction_example_puppeteer": ""
+    }
+  ],
+  "pagination": [],
+  "file_downloads": [],
+  "automation_strategy": {
+    "recommended_flow": "Wait for networkidle. Interact with forms using stable selectors.",
+    "risk_analysis": "Check 'risk_level' fields. High risk selectors (indices/dynamic IDs) may break on site updates.",
+    "selector_stability_summary": "Found 0 forms, 0 inputs. Validate 'Low' risk selectors."
+  }
+}

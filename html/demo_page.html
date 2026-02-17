@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Basic HTML Demo Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        header,
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 10px;
+            color: blue;
+        }
+
+        section {
+            background: white;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 8px;
+        }
+
+        input,
+        select,
+        textarea {
+            display: block;
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 300px;
+        }
+
+        button {
+            padding: 8px 15px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My HTML Demo Page</h1>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#form">Form</a>
+        <a href="https://www.google.com" target="_blank">Google</a>
+        <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Section</h2>
+        <p>This is a basic HTML page that contains different elements such as text, images, links, forms, tables, and
+            lists.</p>
+
+        <h3>Image Example</h3>
+        <img src="https://via.placeholder.com/300" alt="Sample Image">
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h3>Ordered List</h3>
+        <ol>
+            <li>Learn HTML</li>
+            <li>Learn CSS</li>
+            <li>Learn JavaScript</li>
+        </ol>
+
+        <h3>Table Example</h3>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+            </tr>
+            <tr>
+                <td>Aditya</td>
+                <td>21</td>
+                <td>Delhi</td>
+            </tr>
+            <tr>
+                <td>Rahul</td>
+                <td>22</td>
+                <td>Mumbai</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="form">
+        <h2>Contact Form</h2>
+
+        <form action="#" method="post">
+            <label>Full Name:</label>
+            <input type="text" name="fullname" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter your email">
+
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter password">
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+
+            <label>Skills:</label>
+            <input type="checkbox" name="skill" value="html"> HTML
+            <input type="checkbox" name="skill" value="css"> CSS
+            <input type="checkbox" name="skill" value="js"> JavaScript
+
+            <label>Country:</label>
+            <select name="country">
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select>
+
+            <label>Message:</label>
+            <textarea rows="4" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Demo Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

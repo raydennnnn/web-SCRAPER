@@ -1,0 +1,110 @@
+{
+  "forms": [
+    {
+      "description": "Element: form, Text: Login\n\nUsername\n\n\n\nPassword\n\n\nLogin",
+      "type": "form",
+      "primary_selector": "#login-form",
+      "fallback_selector": "",
+      "risk_level": "Low",
+      "interaction_example_puppeteer": "",
+      "method": "POST",
+      "action": "/login",
+      "inputs": [
+        {
+          "description": "Element: input, Pattern: Enter username",
+          "type": "input[text]",
+          "primary_selector": "input[name='user_login']",
+          "fallback_selector": "input[type='text']",
+          "risk_level": "Low",
+          "interaction_example_puppeteer": "await page.fill('input[name=\\'user_login\\']', 'example_value')"
+        },
+        {
+          "description": "Element: input",
+          "type": "input[password]",
+          "primary_selector": "[data-testid='password-input']",
+          "fallback_selector": "input[type='password']",
+          "risk_level": "Low",
+          "interaction_example_puppeteer": "await page.fill('[data-testid=\\'password-input\\']', 'example_value')"
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "description": "Element: input, Pattern: Enter username",
+      "type": "input[text]",
+      "primary_selector": "input[name='user_login']",
+      "fallback_selector": "input[type='text']",
+      "risk_level": "Low",
+      "interaction_example_puppeteer": "await page.fill('input[name=\\'user_login\\']', 'example_value')"
+    },
+    {
+      "description": "Element: input",
+      "type": "input[password]",
+      "primary_selector": "[data-testid='password-input']",
+      "fallback_selector": "input[type='password']",
+      "risk_level": "Low",
+      "interaction_example_puppeteer": "await page.fill('[data-testid=\\'password-input\\']', 'example_value')"
+    }
+  ],
+  "dropdowns": [
+    {
+      "description": "Element: select, Text: United States\nCanada",
+      "type": "select",
+      "primary_selector": "#country-select",
+      "fallback_selector": "",
+      "risk_level": "Low",
+      "interaction_example_puppeteer": "await page.select_option('#country-select', 'option_value')"
+    }
+  ],
+  "buttons": [
+    {
+      "description": "Element: button, Text: Login",
+      "type": "button",
+      "primary_selector": "#btn-submit",
+      "fallback_selector": "",
+      "risk_level": "Low",
+      "interaction_example_puppeteer": "await page.click('#btn-submit')"
+    },
+    {
+      "description": "Element: button, Text: Dynamic Button",
+      "type": "button",
+      "primary_selector": "button",
+      "fallback_selector": "#btn-input-29384723 (Dynamic Risk)",
+      "risk_level": "High",
+      "interaction_example_puppeteer": "await page.click('button')"
+    },
+    {
+      "description": "Element: button, Text: Save Settings",
+      "type": "button",
+      "primary_selector": ".btn.btn-primary",
+      "fallback_selector": "",
+      "risk_level": "Medium",
+      "interaction_example_puppeteer": "await page.click('.btn.btn-primary')"
+    }
+  ],
+  "tables": [
+    {
+      "description": "Element: table, Text: ID\nName\nRole\n\n\n\n\n1\nAlice\nAdmin\n\n\n2\nBob\nUser",
+      "type": "table",
+      "primary_selector": "table",
+      "fallback_selector": "",
+      "risk_level": "High",
+      "interaction_example_puppeteer": "",
+      "headers": [
+        "ID",
+        "Name",
+        "Role"
+      ],
+      "rows_count": 3
+    }
+  ],
+  "links": [],
+  "pagination": [],
+  "file_downloads": [],
+  "automation_strategy": {
+    "recommended_flow": "Wait for networkidle. Interact with forms using stable selectors.",
+    "risk_analysis": "Check 'risk_level' fields. High risk selectors (indices/dynamic IDs) may break on site updates.",
+    "selector_stability_summary": "Found 1 forms, 2 inputs. Validate 'Low' risk selectors."
+  }
+}

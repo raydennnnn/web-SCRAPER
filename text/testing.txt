@@ -1,0 +1,45 @@
+Basic HTML Demo Page
+Welcome to My HTML Demo Page
+About
+Form
+Google
+Wikipedia
+About Section
+This is a basic HTML page that contains different elements such as text, images, links, forms, tables, and lists.
+Image Example
+Unordered List
+HTML
+CSS
+JavaScript
+Ordered List
+Learn HTML
+Learn CSS
+Learn JavaScript
+Table Example
+Name
+Age
+City
+Aditya
+21
+Delhi
+Rahul
+22
+Mumbai
+Contact Form
+Full Name:
+Email:
+Password:
+Gender:
+Male
+Female
+Skills:
+HTML
+CSS
+JavaScript
+Country:
+India
+USA
+UK
+Message:
+Submit
+© 2026 My Demo Website | All Rights Reserved
